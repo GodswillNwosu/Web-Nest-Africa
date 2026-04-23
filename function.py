@@ -115,3 +115,50 @@ for i in StudentData:
     result.append(i["Score"])
 
 print(max(result))
+
+
+# HighestScore = Stud
+# Assignment: 1. Sort the names, 2. filter and display people that have 50 and above 3. Add 2 keys "Grade" and remark 
+
+# TRy and Except
+try:
+    print()
+except:
+    print()
+
+
+# git add, git commit, git push
+
+# Practice 1
+myList = [6,7,2, "str", "Peter", [4,6,8]] # #4
+print(f"this is the maximum number in the inner list: {max(myList[5])}")
+
+name = myList[4]
+print(name)
+
+nameHolder = []
+for i in name:
+    nameHolder.append(i)
+    print(nameHolder)
+
+nameHolder.reverse()
+print("".join(nameHolder).lower())
+
+
+# Practice 2
+myNewList = [6, 7, 2, "str", "Godswill", [4, 6, 8]] 
+
+newName = myNewList[4]
+newList = []
+for i in newName:
+    newList.append(i)
+
+newList.reverse()
+print("".join(newList))
+
+x = ["3","5","7"]
+print("".join(x))
+
+# String Construction
+newNumber = 473 #374
+convertToString = str(newNumber)
